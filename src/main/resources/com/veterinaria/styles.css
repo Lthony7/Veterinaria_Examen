@@ -1,0 +1,40 @@
+.root {
+  -fx-background-color: #f9f9f9;
+}
+
+/* Botones */
+.btn-guardar {
+  -fx-background-color: #145a64;
+  -fx-text-fill: white;
+  -fx-font-weight: bold;
+  -fx-background-radius: 5;
+  -fx-padding: 8 20;
+}
+.btn-guardar:hover {
+  -fx-background-color: #0e3f47;
+}
+
+.btn-limpiar {
+  -fx-background-color: #7f8c8d;
+  -fx-text-fill: white;
+  -fx-font-weight: bold;
+  -fx-background-radius: 5;
+  -fx-padding: 8 20;
+}
+.btn-limpiar:hover {
+  -fx-background-color: #5f6a6a;
+}
+
+/* Etiquetas y campos */
+.label {
+  -fx-font-size: 13px;
+  -fx-text-fill: #145a64;
+}
+.text-field {
+  -fx-border-color: #b0b0b0;
+  -fx-border-radius: 4;
+  -fx-padding: 6;
+}
+.text-field:focused {
+  -fx-border-color: #790817;
+}
